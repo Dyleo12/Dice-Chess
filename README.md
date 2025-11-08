@@ -1,16 +1,11 @@
-# React + Vite
+PLAY HERE -> https://diceroll-chess.vercel.app/
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+saw this idea on a tiktok so decided to spend an afternoon making this. 
 
-Currently, two official plugins are available:
+React, Chess.js, React Chessboard used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+How to play: its normal chess but at the start of your turn you roll the dice which tells you what pieces you are allowed to move for that turn. You make your turn, then your opponent rolls their dice etc. Non selected pieces cannot be moved and the player will always have a legal move available for their rolled pieces. 
 
-## React Compiler
+Local mode available where user controls black and white or a very basic AI mode that uses a random AI with basic hueristics.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This was a super fun learning project in react and AI fundamentals, i also think the product is really fun and cool.
